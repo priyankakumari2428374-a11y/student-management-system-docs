@@ -15,7 +15,7 @@
     .header {
       background: linear-gradient(135deg, #1e3a5f 0%, #2b5b84 100%);
       color: #ffffff;
-      padding: 2.2rem 1.25rem;
+      padding: 2.1rem 1.25rem;
       text-align: center;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
     }
@@ -44,20 +44,20 @@
     .container { max-width: 1020px; margin: 1.5rem auto 2.5rem; padding: 0 1rem; }
     .actions {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
-      margin-bottom: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.4rem;
     }
     .btn {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
-      padding: 0.9rem 1.2rem;
+      text-align: center;
+      padding: 0.85rem 1rem;
       border-radius: 10px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
     }
@@ -100,12 +100,7 @@
       border-radius: 8px;
       background: #e2e8f0;
     }
-    .note {
-      font-size: 0.85rem;
-      color: #64748b;
-      margin-top: 0.6rem;
-      text-align: center;
-    }
+    .note { font-size: 0.85rem; color: #64748b; margin-top: 0.6rem; text-align: center; }
     @media (max-width: 640px) {
       h1 { font-size: 1.4rem; }
       .pdf-frame { height: 520px; }
@@ -116,7 +111,7 @@
   <header class="header">
     <div class="badge">FULL STACK WEB APPLICATION DOCUMENTATION</div>
     <h1>Student Management System</h1>
-    <p class="subtitle">Project Planning and System Architecture Specification (35 Pages &bull; 16 Visual Diagrams)</p>
+    <p class="subtitle">Project Planning and System Architecture Specification (5-Page Summary &amp; 35-Page Full Spec)</p>
     <div class="meta">
       <span><strong>Prepared By:</strong> Priyanka Kumari</span>
       <span><strong>Role:</strong> Full Stack Developer</span>
@@ -126,14 +121,17 @@
 
   <main class="container">
     <div class="actions">
-      <a class="btn btn-primary" href="./Student_Management_System_Project_Architecture_Documentation.pdf" target="_blank" rel="noopener">
-        Open Full PDF (New Tab)
+      <a class="btn btn-teal" href="./Student_Management_System_Summary_5Pages.pdf" target="_blank" rel="noopener">
+        Open 5-Page Summary PDF
       </a>
-      <a class="btn btn-teal" href="./Student_Management_System_Project_Architecture_Documentation.pdf" download>
-        Download PDF (2.5 MB)
+      <a class="btn btn-primary" href="./Student_Management_System_Project_Architecture_Documentation.pdf" target="_blank" rel="noopener">
+        Open Full 35-Page PDF
+      </a>
+      <a class="btn btn-outline" href="./Student_Management_System_Summary_5Pages.docx" download>
+        Download 5-Page DOCX
       </a>
       <a class="btn btn-outline" href="./Student_Management_System_Project_Architecture_Documentation.docx" download>
-        Download DOCX (Word File)
+        Download Full DOCX
       </a>
     </div>
 
@@ -148,14 +146,14 @@
     </section>
 
     <section class="card">
-      <h2>Inline PDF Preview</h2>
+      <h2>5-Page Executive Summary PDF Preview</h2>
       <iframe
         class="pdf-frame"
-        src="./Student_Management_System_Project_Architecture_Documentation.pdf#view=FitH"
-        title="Student Management System Project Architecture Documentation">
+        src="./Student_Management_System_Summary_5Pages.pdf#view=FitH"
+        title="Student Management System 5-Page Summary PDF">
       </iframe>
       <p class="note">
-        On mobile browsers that do not render inline PDFs, tap <strong>Open Full PDF (New Tab)</strong> or <strong>Download PDF</strong> above.
+        On mobile browsers that do not render inline PDFs, tap <strong>Open 5-Page Summary PDF</strong> or <strong>Open Full 35-Page PDF</strong> above.
       </p>
     </section>
   </main>
